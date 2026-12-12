@@ -46,6 +46,13 @@ updated compare flow (old default vs local text, Keep mine / Take new).
 
 ## Seed
 
-The seed is one entry: `hello`, the demo cell (racklr-dev/faraday-cell-hello).
-It proves the path end to end - index entry, pinned install, boot load, tool
-in the catalog - and is the cell the M8 console surface round-trips.
+The seed is two entries:
+
+- `hello` - the demo cell (racklr-dev/faraday-cell-hello). It proves the path
+  end to end - index entry, pinned install, boot load, tool in the catalog -
+  and is the cell the M8 console surface round-trips.
+- `taskboard` - the first shareable cell extracted from faraday
+  (racklr-dev/faraday-cell-taskboard): `/task` parsing and kanban rows, the
+  pure core of `faraday.harness.taskboard`. Its canonical source lives in
+  `faraday.cells.shareable`; the repo is generated from it, so code and repo
+  never drift.
